@@ -19,7 +19,7 @@ class Migration_20250123_134200_drop_unique_name extends \Skeleton\Database\Migr
 	 */
 	public function up() {
 		$db = Database::get();
-		$db->query("ALTER TABLE `file` DROP `unique_name`;");
+		$db->query("ALTER TABLE `file` DROP IF EXISTS `unique_name`;");
 	}
 
 }
